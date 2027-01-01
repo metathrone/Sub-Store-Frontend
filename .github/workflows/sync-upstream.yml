@@ -2,8 +2,8 @@ name: Sync Upstream
 
 on:
   schedule:
-    # 每天 UTC 03:00 (北京时间 11:00) 自动检查并同步上游最新代码
-    - cron: '0 3 * * *'
+    # 每周四 UTC 03:00 (北京时间 11:00) 自动检查并同步上游最新代码
+    - cron: '0 3 * * 4'
   workflow_dispatch:
 
 jobs:
